@@ -1,0 +1,10 @@
+{
+  "name": "jarvis",
+  "private": true,
+  "description": "Jarvis desktop AI assistant powered by Opensky",
+  "scripts": {
+    "start": "npm --prefix opensky start",
+    "check": "npm --prefix opensky run check",
+    "test": "npm --prefix opensky test"
+  }
+}

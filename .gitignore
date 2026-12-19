@@ -1,0 +1,26 @@
+# Personal memory & local profile paths (keep out of git)
+MEMORY.md
+
+# Dependencies, build outputs, and vendor binaries
+node_modules/
+opensky/node_modules/
+opensky/dist/
+opensky/vendor/
+coverage/
+
+# Secrets & local runtime config
+.env
+.env.*
+preferences.json
+*.key
+*.pem
+*.p12
+*.pfx
+*.p8
+*.cer
+*.provisionprofile
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
